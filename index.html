@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ТопGo — прототип доставки</title>
+  <link rel="stylesheet" href="./style.css?v=new-year-raffle">
+  <script defer src="./learning-content.js?v=learning-flow-1"></script>
+  <script defer src="./profile.js?v=custom-home-shortcuts"></script>
+  <script defer src="./auth.js?v=registration-progress"></script>
+  <script defer src="./app.js?v=new-year-raffle"></script>
+</head>
+<body>
+  <div class="phone">
+    <div id="view"></div>
+    <div id="notice" role="status"><div class="notice-message"></div></div>
+    <dialog id="sheet" aria-labelledby="sheet-title">
+      <div class="grip" aria-hidden="true"></div>
+      <header class="sheet-header">
+        <h2 id="sheet-title"></h2>
+        <button class="icon-button sheet-close" type="button" data-action="close" aria-label="Закрыть"><img src="./assets/close.svg" alt=""></button>
+      </header>
+      <div id="sheet-body"></div>
+    </dialog>
+  </div>
+</body>
+</html>
