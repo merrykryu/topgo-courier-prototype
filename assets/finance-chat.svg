@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Button">
+<rect width="40" height="40" rx="10" fill="url(#paint0_linear_0_134)" fill-opacity="0.15"/>
+<path id="Vector" d="M27.2 11H12.8C12.3226 11 11.8648 11.1896 11.5272 11.5272C11.1896 11.8648 11 12.3226 11 12.8V29L14.6 25.4H27.2C27.6774 25.4 28.1352 25.2104 28.4728 24.8728C28.8104 24.5352 29 24.0774 29 23.6V12.8C29 12.3226 28.8104 11.8648 28.4728 11.5272C28.1352 11.1896 27.6774 11 27.2 11Z" fill="#FF2740"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_134" x1="0" y1="20" x2="40" y2="20" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF2740"/>
+<stop offset="0.177222" stop-color="#FF2740"/>
+<stop offset="0.432222" stop-color="#FF2740"/>
+<stop offset="0.717222" stop-color="#4676EF"/>
+<stop offset="0.867222" stop-color="#4676EF"/>
+<stop offset="1" stop-color="#4676EF"/>
+</linearGradient>
+</defs>
+</svg>

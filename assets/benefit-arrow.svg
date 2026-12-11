@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="twemoji:left-arrow" clip-path="url(#clip0_0_144)">
+<path id="Vector" d="M20 17.7778C20 18.3671 19.7659 18.9324 19.3491 19.3491C18.9324 19.7659 18.3671 20 17.7778 20H2.22222C1.63285 20 1.06762 19.7659 0.650874 19.3491C0.234126 18.9324 0 18.3671 0 17.7778V2.22222C0 1.63285 0.234126 1.06762 0.650874 0.650874C1.06762 0.234126 1.63285 0 2.22222 0L17.7778 0C18.3671 0 18.9324 0.234126 19.3491 0.650874C19.7659 1.06762 20 1.63285 20 2.22222V17.7778Z" fill="#3B88C3"/>
+<path id="Vector_2" d="M15 8H10.5V4.5L4 10L10.5 15.5V12H15V8Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_144">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
